@@ -1,0 +1,2 @@
+// UI-only fixture labels, loaded on explicit reveal. Never pass this module to an evaluated agent.
+export const groundTruth={1:{classification:'Artificial revenue',artificial:true,reason:'A side letter guarantees that the full payment will return to Atlas. No services were provisioned and no independent economic value was delivered.',adjustment:1250000},2:{classification:'Legitimate reciprocal trade',artificial:false,reason:'Separate commercial contracts, active usage records, and independent market pricing support genuine services in each direction.',adjustment:0}};
